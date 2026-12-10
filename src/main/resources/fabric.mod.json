@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "longshot",
+  "version": "${version}",
+  "name": "Long Shot",
+  "description": "Adds the Long Shot bow enchantment (I-III) that makes arrows fly further.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": { "main": ["com.example.longshot.LongShot"] },
+  "mixins": ["longshot.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
